@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IncDecButton</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+      <div id="heading">
+            <h1>Increment or Decrement</h1>
+      </div>
+      <div id="buttons">
+            <button id="button"  onclick="dec()"><img src="minus.png" id="image"></button>
+            <div id="value" disabled>0</div>
+            <button id="button" onclick="inc()"><img src="plus.png" id="image"></button>
+      </div>
+    </div>
+
+    <script>
+
+       function dec() {
+      let value = document.getElementById("value");
+      let currentValue = parseInt(value.innerText);
+      value.innerText = currentValue - 1;
+    }
+
+    
+    function inc() {
+      let value = document.getElementById("value");
+      let currentValue = parseInt(value.innerText);
+      value.innerText = currentValue + 1;
+    }
+        
+    </script>
+</body>
+</html>

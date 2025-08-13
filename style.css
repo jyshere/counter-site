@@ -1,0 +1,33 @@
+#wrapper{
+    padding:0;
+    margin:0;
+    width:100vw;
+    height:100vh;
+    justify-items: center;
+    align-content: center;
+    background-color: rgb(173, 223, 236);
+    gap:10px;
+}
+
+#buttons{
+    display:flex;
+    justify-content: space-between;
+    width:200px;
+    border:5px solid rgb(0, 0, 0);
+    border-radius: 3px;
+    padding:10px;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    
+}
+#image{
+    height:17px;
+    width:15px;
+    
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:active {
+  background-color: #5877be; /* light red */
+}
